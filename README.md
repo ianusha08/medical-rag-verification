@@ -52,7 +52,21 @@ docker compose up --build
 ```
 - Frontend: `http://localhost:5173`
 - Backend API: `http://localhost:8000`
-
 ---
+
+## 🧪 Automated Benchmarking (Sprint Task T2.4)
+
+Run the automated error-injection evaluation suite:
+```bash
+# In backend terminal
+python3 -c "
+from app.main import app
+from fastapi.testclient import TestClient
+client = TestClient(app)
+res = client.get('/api/v1/evaluation/run')
+print('Evaluation Accuracy:', res.json()['accuracy_pct'], '%')
+"
+```
+Or directly from the **Benchmarks** tab on the web dashboard.
 
 

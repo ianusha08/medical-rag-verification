@@ -21,6 +21,7 @@
 
 ---
 
+## 🚀 Quickstart: Running Locally
 
 ### 1. Backend Setup
 ```bash

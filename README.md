@@ -67,6 +67,5 @@ res = client.get('/api/v1/evaluation/run')
 print('Evaluation Accuracy:', res.json()['accuracy_pct'], '%')
 "
 ```
-Or directly from the **Benchmarks** tab on the web dashboard.
 
 
